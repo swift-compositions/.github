@@ -9,3 +9,4 @@ description: "Organization-level community-health defaults for swift-composition
 # express the exemption.
 readme:
   family: G
+layer: compositions
